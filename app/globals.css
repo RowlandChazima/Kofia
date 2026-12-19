@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* ==========================================================================
+   KOFiA Brand Theme Tokens
+   Strict 5-Color Flat Palette (no gradients, no off-brand hues):
+   - Primary Black:   #0A0A0A
+   - Brand Blue:      #2F5FFF
+   - Pure White:      #FFFFFF
+   - Off-White/Cream: #F5F3EF
+   - Light Blue Tint: #D6E0FF
+   ========================================================================== */
+@theme inline {
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+
+  --color-kofia-black: #0A0A0A;
+  --color-kofia-blue: #2F5FFF;
+  --color-kofia-white: #FFFFFF;
+  --color-kofia-cream: #F5F3EF;
+  --color-kofia-tint: #D6E0FF;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0A0A0A;
+    color: #FFFFFF;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    font-family: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+    background-color: #0A0A0A;
+    color: #FFFFFF;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #2F5FFF;
+    color: #FFFFFF;
+  }
+}

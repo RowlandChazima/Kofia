@@ -1,0 +1,6 @@
+{
+  "name": "KOFiA — Independent Creative Studio",
+  "description": "An independent creative studio specializing in brand identity, web design, motion, and illustration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
